@@ -51,5 +51,5 @@ Prerequisites
 
 1. Clone Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/student-pickdrop-gps.git
+git clone https://github.com/nayyab10122004/GPS_integration.git
 cd student-pickdrop-gps
